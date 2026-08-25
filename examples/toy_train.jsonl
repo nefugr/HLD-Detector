@@ -1,8 +1,0 @@
-{"id":"h-01","text":"The committee reviewed the proposal during its regular meeting and recorded the decision in the minutes.","label":"human"}
-{"id":"h-02","text":"I took the train after work, although the rain delayed the evening service by a few minutes.","label":"human"}
-{"id":"h-03","text":"The museum changed its opening hours after visitors asked for more time on weekends.","label":"human"}
-{"id":"h-04","text":"Our tests exposed a regression in the parser, so we postponed the release until the fix was reviewed.","label":"human"}
-{"id":"m-01","text":"The proposal demonstrates a comprehensive framework that significantly enhances operational efficiency and improves decision making.","label":"machine"}
-{"id":"m-02","text":"In conclusion, this approach provides a robust and scalable solution for a wide range of practical applications.","label":"machine"}
-{"id":"m-03","text":"Furthermore, the results highlight the importance of adopting innovative strategies in an evolving technological landscape.","label":"machine"}
-{"id":"m-04","text":"Overall, the analysis offers valuable insights and establishes a strong foundation for future research directions.","label":"machine"}
