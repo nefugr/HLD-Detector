@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use HLD-Detector, please cite the associated paper."
+title: "HLD-Detector"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Guo
+    given-names: Rui
+  - family-names: Zeng
+    given-names: Weibin
+preferred-citation:
+  type: conference-paper
+  title: "HLD: Approximate Hierarchical Linguistic Distribution Modeling for LLM-Generated Text Detection"
+  authors:
+    - family-names: Guo
+      given-names: Rui
+    - family-names: Zeng
+      given-names: Weibin
+    - family-names: Wu
+      given-names: Fuzhang
+  year: 2026
