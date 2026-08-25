@@ -1,6 +1,6 @@
 # HLD-Detector
 
-Official implementation of [HLD: Approximate Hierarchical Linguistic Distribution Modeling for LLM-Generated Text Detection](https://openreview.net/forum?id=l9mqzHROGu).
+Official implementation of [HLD: Approximate Hierarchical Linguistic Distribution Modeling for LLM-Generated Text Detection](https://openreview.net/forum?id=l9mqzHROGu)[ICLR 2026].
 
 ## Installation
 
